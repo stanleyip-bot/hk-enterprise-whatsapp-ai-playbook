@@ -35,6 +35,7 @@
 
 ## 实战专题目录（持续更新）
 
+- [2026-12-08 ｜ 跨境 B2B 报价慢半拍？用 WhatsApp AI 智能体把询盘跟进压到 5 分钟](./articles/2026-12-08-whatsapp-ai-agent-b2b-quotation-cn.md)
 - [2026-12-03 ｜ 香港 WhatsApp AI 智能体：7 天本地边缘部署实战](./articles/2026-12-03-hong-kong-whatsapp-ai-agent-edge-deployment-cn.md)
 - [01. 香港牙科与医美诊所：如何用 WhatsApp AI 减少预约 No-Show 与提升转化？](./articles/01-clinic-whatsapp-ai-noshow.md)
 - [02. 香港 PDPO 隐私条例下：企业本地 Edge AI 部署 vs 公有云架构对比](./articles/02-hk-pdpo-edge-ai-vs-cloud.md)
