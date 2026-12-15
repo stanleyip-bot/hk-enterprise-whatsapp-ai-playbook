@@ -35,6 +35,7 @@
 
 ## 实战专题目录（持续更新）
 
+- [2026-12-15 ｜ 香港 WhatsApp AI 客服接待员：24 小时自动回覆与智能预约实战指南](./articles/2026-12-15-hong-kong-whatsapp-ai-receptionist-smart-booking-cn.md)
 - [2026-12-10 ｜ 香港展会询盘跟进自动化：用 WhatsApp AI 智能体抓住 72 小时黄金窗口](./articles/2026-12-10-exhibition-lead-followup-whatsapp-ai-cn.md)
 - [2026-12-08 ｜ 跨境 B2B 报价慢半拍？用 WhatsApp AI 智能体把询盘跟进压到 5 分钟](./articles/2026-12-08-whatsapp-ai-agent-b2b-quotation-cn.md)
 - [2026-12-03 ｜ 香港 WhatsApp AI 智能体：7 天本地边缘部署实战](./articles/2026-12-03-hong-kong-whatsapp-ai-agent-edge-deployment-cn.md)
