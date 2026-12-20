@@ -35,6 +35,7 @@
 
 ## 实战专题目录（持续更新）
 
+- [2026-12-21 ｜ AI 攻击已经快过人手防御？香港中小企用 Mac mini 本地 Edge AI 守住 WhatsApp 数据主权与 PDPO 合规](./articles/2026-12-21-hk-sme-mac-mini-local-edge-ai-pdpo-whatsapp-data-sovereignty-cn.md)
 - [2026-12-17 ｜ 电话查询永远打不通？Gemini Live Duplex 语音模型如何让香港中小企用 AI 语音客服即时接单与分流](./articles/2026-12-17-hong-kong-ai-voice-customer-service-gemini-live-duplex-cn.md)
 - [2026-12-17 ｜ 香港餐饮与零售自救指南：用 WhatsApp AI 取代传统 POS 会员系统的 3 大优势](./articles/2026-12-17-whatsapp-ai-membership-system-replace-pos-hong-kong-cn.md)
 - [2026-12-15 ｜ 教育机构与 NGO 的 AI 数据库自动化：如何合规建立 500+ 决策人联络名单？](./articles/2026-12-15-ai-database-automation-education-ngo-hong-kong-cn.md)
