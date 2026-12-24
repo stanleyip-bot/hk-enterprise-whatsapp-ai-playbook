@@ -35,6 +35,7 @@
 
 ## 实战专题目录（持续更新）
 
+- [2026-12-25 ｜ Anthropic 揭露 AI Agent 包办一半研究、人均程式输出暴增 150 倍：香港 B2B 顾问与地产代理如何用 09:00 晨间战报与意向评分抢单](./articles/2026-12-25-hong-kong-b2b-sales-morning-battle-report-intent-scoring-cn.md)
 - [2026-12-25 ｜ 拓昇智能圣诞快乐 2026：香港中小企业 AI 自动化一年实战回顾](./articles/2026-12-25-merry-christmas-2026-hong-kong-sme-ai-automation-cn.md)
 - [2026-12-21 ｜ AI 攻击已经快过人手防御？香港中小企用 Mac mini 本地 Edge AI 守住 WhatsApp 数据主权与 PDPO 合规](./articles/2026-12-21-hk-sme-mac-mini-local-edge-ai-pdpo-whatsapp-data-sovereignty-cn.md)
 - [2026-12-17 ｜ 电话查询永远打不通？Gemini Live Duplex 语音模型如何让香港中小企用 AI 语音客服即时接单与分流](./articles/2026-12-17-hong-kong-ai-voice-customer-service-gemini-live-duplex-cn.md)
